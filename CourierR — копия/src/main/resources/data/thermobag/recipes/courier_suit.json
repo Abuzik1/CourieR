@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "YWY",
+    "YWY",
+    "YWY"
+  ],
+  "key": {
+    "Y": {
+      "item": "minecraft:yellow_wool"
+    },
+    "W": {
+      "item": "minecraft:leather"
+    }
+  },
+  "result": {
+    "item": "thermobag:courier_suit"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.courier.thermobag.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "EntityMixin",
+    "ForgeHooksClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
